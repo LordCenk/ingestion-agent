@@ -1,0 +1,9 @@
+[
+  {
+    "timestamp": "2026-04-22T10:30:00+05:30",
+    "device_id": "sensor_1",
+    "event_type": "temperature_reading",
+    "temperature": 71.2,
+    "unit": "celsius"
+  }
+]
